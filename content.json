@@ -14,16 +14,12 @@
    "href": "#about"
   },
   {
-   "label": "Services",
-   "href": "#services"
-  },
-  {
-   "label": "Projects",
-   "href": "#projects"
-  },
-  {
    "label": "Contact",
    "href": "#contact"
+  },
+  {
+   "label": "Services",
+   "href": "#services"
   }
  ],
  "hero": {
@@ -34,7 +30,7 @@
   "btnHref": "#contact",
   "portrait": {
    "t": "i",
-   "r": "uploads/mvfytmvr-lrm-20260619-142816-jpg.jpg",
+   "r": "uploads/mxojc5eo-1797328242522-jpg-1.jpg",
    "a": "Portrate",
    "p": ""
   }
@@ -372,7 +368,7 @@
   "waLabel": "WhatsApp me"
  },
  "footer": {
-  "big": "$atyam\nSingh",
+  "big": "$atyam \nSingh",
   "socials": [
    {
     "label": "@me__satyamm",
